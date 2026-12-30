@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "ownerId": "id79000000009",
+  "deliveries": [
+    {
+      "schema": 1,
+      "revision": 1,
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "shootId": "sd_today_wed",
+      "ownerId": "id79000000009",
+      "state": "ready",
+      "link": "https://example.com/gallery/sd_today_wed",
+      "linkSource": "pasted",
+      "count": null
+    }
+  ]
+}
